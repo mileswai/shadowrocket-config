@@ -1,6 +1,6 @@
 # Shadowrocket Config
 
-Miles 自己的 Shadowrocket 配置，基于 LingJingMaster/Shadowrocket-Rules 与 blackmatrix7/ios_rule_script 的规则集，补全了 AI 服务分流。
+Shadowrocket 配置，基于 LingJingMaster/Shadowrocket-Rules 与 blackmatrix7/ios_rule_script 的规则集，补全了 AI 服务分流。
 
 ## 引用方式
 
